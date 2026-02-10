@@ -27,3 +27,5 @@ The solution uses recursion by breaking the problem into smaller subproblems:
    - Append the removed character to the end
 
 This approach mirrors how recursion naturally solves problems by reducing them until a simple case is reached.
+
+Diagram Video: https://youtu.be/43EVv1l_yC4
